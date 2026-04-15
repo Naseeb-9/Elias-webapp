@@ -1,0 +1,5 @@
+{
+  "name": "V1.1: Elias Health Ambient AI Clinical Assistant",
+  "description": "A website for Elias, an AI clinical assistant that can record, summarize, and assist with clinical consultations in real-time.",
+  "requestFramePermissions": []
+}

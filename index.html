@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Elias AI Clinical Assistant</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              elias: {
+                purple: '#6344BB',
+                lightPurple: '#F5F3FF',
+                lavender: '#E9E4FF',
+                text: '#1A1A1A',
+                gray: '#F9FAFB',
+              },
+            },
+            keyframes: {
+              wavePulse: {
+                '0%, 100%': { transform: 'scaleY(1)', opacity: 0.5 },
+                '50%': { transform: 'scaleY(1.5)', opacity: 1 },
+              },
+              fadeIn: {
+                '0%': { opacity: 0, transform: 'translateY(10px)' },
+                '100%': { opacity: 1, transform: 'translateY(0)' },
+              },
+              ripple: {
+                '0%': { transform: 'scale(1)', opacity: '0.4' },
+                '100%': { transform: 'scale(4)', opacity: '0' },
+              },
+              expandCircle: {
+                '0%': { transform: 'scale(0)', opacity: '0' },
+                '100%': { transform: 'scale(25)', opacity: '1' },
+              },
+              progress: {
+                '0%': { width: '0%' },
+                '100%': { width: '100%' }
+              },
+              float: {
+                '0%, 100%': { transform: 'translateY(0)' },
+                '50%': { transform: 'translateY(-20px)' },
+              }
+            },
+            animation: {
+              wave: 'wavePulse 1.5s ease-in-out infinite',
+              fadeIn: 'fadeIn 0.4s ease-out forwards',
+              ripple: 'ripple 2s cubic-bezier(0, 0.2, 0.8, 1) infinite',
+              expand: 'expandCircle 1s ease-in-out forwards',
+              float: 'float 6s ease-in-out infinite',
+            },
+          },
+        },
+      }
+    </script>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+      body {
+        font-family: 'Inter', sans-serif;
+        margin: 0;
+        padding: 0;
+      }
+      .custom-scrollbar::-webkit-scrollbar {
+        width: 6px;
+      }
+      .custom-scrollbar::-webkit-scrollbar-track {
+        background: transparent;
+      }
+      .custom-scrollbar::-webkit-scrollbar-thumb {
+        background: #E5E7EB;
+        border-radius: 10px;
+      }
+    </style>
+  </head>
+  <body class="bg-elias-gray dark:bg-slate-950 overflow-x-hidden">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
